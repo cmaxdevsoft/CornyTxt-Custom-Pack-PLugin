@@ -1,0 +1,19 @@
+resource-pack:
+  description: "Gói tài nguyên vật phẩm và giao diện CornyTxt"
+  min-format: 64
+  max-format: 94
+  send-on-join: true
+  url: "https://pikamc.vn/storage/resource_pack/21956_cornytxt-resource-pack_1797001021.zip"
+  sha1: "85AE8B406CD586CE49A7BB815A5B2F00755813A5"
+  required: true
+  prompt: "<yellow>Tải gói tài nguyên của máy chủ"
+  http-server:
+    enabled: false
+    bind-address: "0.0.0.0"
+    port: 8163
+    public-url: ""
+
+ui-customization:
+  enabled: true
+  assets-directory: "ui"
+

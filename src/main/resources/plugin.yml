@@ -1,0 +1,48 @@
+name: CornyTxt
+version: '0.1.1'
+main: com.cornytxt.CornyTxtPlugin
+api-version: '1.21.11'
+description: Vật phẩm tùy chỉnh, thú cưng mini và gói tài nguyên
+authors: [SNOWWING]
+softdepend: [Vault]
+commands:
+  cornytxt:
+    description: Quản lý vật phẩm CornyTxt và gói tài nguyên
+    usage: /cornytxt [reload [weapons]|pack|give <player> <item> [amount]]
+    aliases: [ct]
+  vukhi:
+    description: Sửa lore và nạp lại cấu hình vũ khí
+    usage: /vukhi <edit|reload|done>
+    permission: cornytxt.admin
+  lore:
+    description: Sửa một dòng lore của vũ khí đang cầm
+    usage: /lore <dòng> <nội dung>
+    permission: cornytxt.admin
+  pet:
+    description: Mở bộ sưu tập và triệu hồi thú cưng mini
+    usage: /pet [list|follow|rename <tên>|remove|<pet>]
+  thuanhoa:
+    description: Bật chế độ thuần hóa, sau đó chuột phải vào mob
+    usage: /thuanhoa
+  nangcap:
+    description: Nâng cấp pet đang được gọi
+    usage: /nangcap
+  code:
+    description: Nhập mã quà tặng
+    usage: /code <ma>
+  pvp:
+    description: Bật hoặc tắt PvP cá nhân
+    usage: /pvp [on|off]
+  quaylai:
+    description: Quay lại vị trí vừa chết trong 30 giây
+    usage: /quaylai
+  ck:
+    description: Chuyển tiền cho người chơi khác
+    usage: /ck <người nhận> <số tiền>
+  fix:
+    description: Sửa miễn phí vật phẩm đang cầm
+    usage: /fix
+permissions:
+  cornytxt.admin:
+    description: Reload CornyTxt and give custom items
+    default: op

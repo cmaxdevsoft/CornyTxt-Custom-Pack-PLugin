@@ -1,0 +1,102 @@
+config-version: 2
+weapons:
+  skulk_sword:
+    material: NETHERITE_SWORD
+    name: "<gradient:#21f0cf:#95a9ff><bold>Kiếm Âm Vang Sculk"
+    lore:
+      - "<gray><bold>CẤP ĐỘ: <aqua>★★★★★"
+      - "<red><bold>⚔ KỸ NĂNG: <white>SÓNG ÂM"
+      - "<yellow><bold>SHIFT + PHẢI CHUỘT: <white>6S"
+      - "<red><bold>⚔ SÁT THƯƠNG: <white>14 • TẦM 30"
+      - "<dark_aqua><bold>SONIC BOOM: <white>20 • TỐI ĐA 20"
+      - "<gray><bold>BÓNG TỐI • CHẬM • HẤT VĂNG"
+      - "<red><bold>♥ HÚT MÁU: <white>22%"
+      - "<green><bold>✚ TÁI TẠO: <aqua>II <green>• KHÁNG CỰ: <aqua>I"
+      - "<aqua><bold>◎ HÀO QUANG: <white>QUANH NGƯỜI"
+      - "<white><bold>⚔ SẮC BÉN XVIII • QUÉT CẠNH XVI"
+      - "<white><bold>✦ NHẶT ĐỒ XII • BỀN BỈ XVIII"
+      - "<white><bold>✦ SỬA CHỮA X"
+      - "<#ed35ff><bold>MYTHICAL"
+    enchantments:
+      sharpness: 18
+      sweeping_edge: 16
+      looting: 12
+      unbreaking: 18
+      mending: 10
+    skill:
+      cooldown-seconds: 6
+      range: 30
+      target-radius: 4.5
+      max-targets: 20
+      actions:
+        - type: damage
+          amount: 14
+        - type: effect
+          effect: darkness
+          duration-ticks: 100
+          amplifier: 0
+        - type: effect
+          effect: slowness
+          duration-ticks: 120
+          amplifier: 2
+        - type: knockback
+          strength: 1.8
+          lift: 0.45
+          direction: away
+        - type: particle
+          particle: SONIC_BOOM
+          count: 20
+          travel: true
+          travel-ticks: 10
+          spread-x: 0.03
+          spread-y: 0.03
+          spread-z: 0.03
+        - type: block-particle
+          material: SCULK
+          count: 220
+          spread-x: 4.5
+          spread-y: 2.4
+          spread-z: 4.5
+          speed: 0.18
+        - type: particle
+          particle: SCULK_SOUL
+          count: 240
+          spread-x: 4.5
+          spread-y: 2.6
+          spread-z: 4.5
+          speed: 0.18
+        - type: sound
+          sound: entity.warden.sonic_boom
+          volume: 2.0
+          pitch: 0.8
+    on-hit:
+      sweep-attack: true
+      lifesteal:
+        percent: 0.22
+        minimum: 0.5
+        maximum: 2.5
+        cooldown-ticks: 10
+    on-hold:
+      effects:
+        - effect: regeneration
+          duration-ticks: 50
+          amplifier: 1
+        - effect: resistance
+          duration-ticks: 50
+          amplifier: 0
+      aura:
+        block: SCULK
+        particle: SCULK_SOUL
+        points: 8
+        radius: 0.85
+        height: 0.3
+    recipe:
+      shape:
+        - "EWE"
+        - " D "
+        - " N "
+      ingredients:
+        E: ECHO_SHARD
+        W: SCULK_CATALYST
+        D: DIAMOND
+        N: NETHERITE_INGOT
